@@ -1,0 +1,13 @@
+{
+  "tag": "final_sgd",
+  "run": "20261124-005134_final_sgd",
+  "epochs": 40,
+  "arch": "smallcnn",
+  "pad_mode": "reflect",
+  "plain_val_acc": 0.9042,
+  "tta_val_acc": 0.91,
+  "plain_test_acc": 0.8972,
+  "tta_test_acc": 0.906,
+  "delta_val": 0.0058,
+  "delta_test": 0.0088
+}

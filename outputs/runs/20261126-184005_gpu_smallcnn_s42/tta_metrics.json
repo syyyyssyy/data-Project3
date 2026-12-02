@@ -1,0 +1,13 @@
+{
+  "tag": "gpu_smallcnn_s42",
+  "run": "20261126-184005_gpu_smallcnn_s42",
+  "epochs": 60,
+  "arch": "smallcnn",
+  "pad_mode": "reflect",
+  "plain_val_acc": 0.9108,
+  "tta_val_acc": 0.9172,
+  "plain_test_acc": 0.9039,
+  "tta_test_acc": 0.9093,
+  "delta_val": 0.0064,
+  "delta_test": 0.0054
+}

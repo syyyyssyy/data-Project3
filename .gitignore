@@ -1,0 +1,17 @@
+# 忽略本机环境和可重新下载的数据；保留 outputs/ 中的实验产物
+.venv/
+__pycache__/
+*.pyc
+.tmp/
+.tmp_gpu/
+.torch-cache/
+torchinductor_*/
+.dsh-write-test
+
+# CIFAR-10 原始数据（约 170MB，跑一次脚本会自动下载）
+data/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store

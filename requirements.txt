@@ -1,0 +1,7 @@
+# Python 依赖（本作业在 Python 3.13.7 上验证通过）
+# 有 NVIDIA GPU 时把 torch/torchvision 换成 CUDA 版本：
+#   pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cu121
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.5
+matplotlib==3.11.2

@@ -1,0 +1,7 @@
+tag,run,epochs,arch,pad_mode,plain_val_acc,tta_val_acc,plain_test_acc,tta_test_acc,delta_val,delta_test
+combo_sgd_reflect_nodrop,20261124-002917_combo_sgd_reflect_nodrop,20,smallcnn,reflect,0.8866,0.8934,0.8827,0.8888,0.0068,0.0061
+final_sgd,20261124-005134_final_sgd,40,smallcnn,reflect,0.9042,0.91,0.8972,0.906,0.0058,0.0088
+final_sgd_60,20261124-192418_final_sgd_60,60,smallcnn,reflect,0.9096,0.916,0.9046,0.9163,0.0064,0.0117
+gpu_smallcnn_s42,20261126-184005_gpu_smallcnn_s42,60,smallcnn,reflect,0.9108,0.9172,0.9039,0.9093,0.0064,0.0054
+gpu_r18_pre_s42,20261126-184411_gpu_r18_pre_s42,40,resnet18,reflect,0.962,0.964,0.9594,0.9625,0.002,0.0031
+gpu_r18_scratch_s42,20261126-185213_gpu_r18_scratch_s42,40,resnet18,reflect,0.9296,0.935,0.9342,0.939,0.0054,0.0048

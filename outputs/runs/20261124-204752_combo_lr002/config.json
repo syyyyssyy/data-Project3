@@ -1,0 +1,31 @@
+{
+  "data_dir": "data",
+  "val_ratio": 0.1,
+  "num_workers": 0,
+  "arch": "smallcnn",
+  "channels": [
+    32,
+    64,
+    128
+  ],
+  "dropout": 0.0,
+  "pretrained": false,
+  "epochs": 20,
+  "batch_size": 128,
+  "lr": 0.02,
+  "weight_decay": 0.0005,
+  "optimizer": "sgd",
+  "scheduler": "cosine",
+  "warmup_epochs": 1,
+  "early_stop_patience": 8,
+  "label_smoothing": 0.0,
+  "aug": "basic",
+  "pad_mode": "reflect",
+  "seed": 42,
+  "num_threads": 0,
+  "tag": "combo_lr002",
+  "out_root": "outputs",
+  "device": "auto",
+  "max_train_batches": 0,
+  "max_val_batches": 0
+}

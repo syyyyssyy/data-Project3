@@ -1,0 +1,13 @@
+{
+  "tag": "combo_sgd_reflect_nodrop",
+  "run": "20261124-002917_combo_sgd_reflect_nodrop",
+  "epochs": 20,
+  "arch": "smallcnn",
+  "pad_mode": "reflect",
+  "plain_val_acc": 0.8866,
+  "tta_val_acc": 0.8934,
+  "plain_test_acc": 0.8827,
+  "tta_test_acc": 0.8888,
+  "delta_val": 0.0068,
+  "delta_test": 0.0061
+}

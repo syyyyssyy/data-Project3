@@ -1,0 +1,13 @@
+{
+  "tag": "gpu_r18_pre_s42",
+  "run": "20261126-184411_gpu_r18_pre_s42",
+  "epochs": 40,
+  "arch": "resnet18",
+  "pad_mode": "reflect",
+  "plain_val_acc": 0.962,
+  "tta_val_acc": 0.964,
+  "plain_test_acc": 0.9594,
+  "tta_test_acc": 0.9625,
+  "delta_val": 0.002,
+  "delta_test": 0.0031
+}

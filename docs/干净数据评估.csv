@@ -1,0 +1,9 @@
+run,tag,clean_train_acc,val_acc,test_acc,gap_train_minus_val
+20261122-165822_abl_aug_none,abl_aug_none,0.9872,0.8364,0.836,0.1508
+20261122-171950_abl_aug_strong,abl_aug_strong,0.8791,0.8472,0.8422,0.0319
+20261122-174139_abl_pad_reflect,abl_pad_reflect,0.8949,0.8574,0.8563,0.0375
+20261122-163814_abl_ref20,abl_ref20,0.8883,0.8536,0.8493,0.0347
+20261119-102748_baseline,baseline,0.9329,0.8784,0.8725,0.0545
+20261122-180201_final_reflect,final_reflect,0.9391,0.8844,0.876,0.0547
+20261124-005134_final_sgd,final_sgd,0.9694,0.9042,0.8972,0.0652
+20261124-192418_final_sgd_60,final_sgd_60,0.9818,0.9096,0.9046,0.0722

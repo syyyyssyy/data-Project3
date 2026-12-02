@@ -1,0 +1,32 @@
+{
+  "data_dir": "data",
+  "val_ratio": 0.1,
+  "num_workers": 0,
+  "arch": "smallcnn",
+  "channels": [
+    32,
+    64,
+    128
+  ],
+  "dropout": 0.3,
+  "pretrained": false,
+  "epochs": 1,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "optimizer": "adamw",
+  "scheduler": "cosine",
+  "warmup_epochs": 1,
+  "early_stop_patience": 8,
+  "label_smoothing": 0.0,
+  "aug": "basic",
+  "pad_mode": "constant",
+  "seed": 42,
+  "num_threads": 0,
+  "tag": "gpu_smoke",
+  "out_root": "outputs",
+  "device": "cuda",
+  "max_train_batches": 5,
+  "max_val_batches": 2,
+  "no_test": true
+}
